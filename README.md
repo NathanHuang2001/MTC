@@ -10,7 +10,7 @@ MTC is a Godot project that combines a visual-novel experience with rhythm-game 
 
 1. Clone or download this repository.
 2. Open the repository's `project.godot` file in Godot 3.x, or import the repository folder through the Project Manager.
-3. Run the project from the editor ( press **F6** to run the configured main scene, or **F5** to run the project).
+3. Click **Run Project** or press **F5** in the editor.
 
 The main scene is `src/Main Menu/nodMainMenu.tscn`. During rhythm-game sections, use the arrow keys or the equivalent **H/J/K/L** keys:
 
